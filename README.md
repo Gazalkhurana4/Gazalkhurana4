@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Gazal Khurana 👋
 
-<!--
-**Gazalkhurana4/Gazalkhurana4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*1st-Year B.Tech ECE Student | USICT (GGSIPU, Main Campus) 
+Exploring hardware circuit design, embedded systems, and microcontroller programming.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I'm Currently Working On
+- Building foundational analog, digital, and embedded circuit simulations in *Tinkercad*
+- Writing embedded *C* firmware for *Arduino* microcontrollers
+- Documenting circuit schematics, breadboard layouts, and lab verifications
+
+### 🛠️ Tools & Skills
+- *Programming:* C, Embedded C (Arduino)
+- *Simulation & Hardware:* Tinkercad Circuits, Breadboarding, Digital Multimeter & Oscilloscope Basics
+
+### 📌 Featured Hardware Projects
+- *[Arduino Traffic Light Controller](https://github.com)* — Sequential traffic signal control system built on Arduino Uno using embedded C, complete with breadboard layout and circuit schematic.
+
+---
+
+### 📫 Connect With Me
+- *GitHub:* [https://github.com](https://github.com)
+  
