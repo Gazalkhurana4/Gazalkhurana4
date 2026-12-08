@@ -1,7 +1,7 @@
 # Hi, I'm Gazal Khurana 👋
 
-*1st-Year B.Tech ECE Student | USICT (GGSIPU, Main Campus) 
-Exploring hardware circuit design, embedded systems, and microcontroller programming.
+**1st-Year B.Tech ECE Student | USICT (GGSIPU, Main Campus) 
+Exploring hardware circuit design, embedded systems, and microcontroller programming.**
 
 ---
 
